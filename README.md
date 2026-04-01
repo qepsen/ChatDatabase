@@ -15,7 +15,7 @@ CREATE DATABASE chat_db;
 \i PostgreSQL/queries.sql
 ```
 
-### MongoDB
+### MongoDB 
 
 ```bash
 mongosh
